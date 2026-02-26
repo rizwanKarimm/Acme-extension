@@ -1,0 +1,20 @@
+{
+    "name": "acme/module-quickcheckout",
+    "description": "Professional One Step Checkout with 3-column layout and premium features",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "OSL-3.0",
+    "require": {
+        "php": "~7.4.0||~8.1.0||~8.2.0",
+        "acme/module-base": "1.0.0",
+        "magento/module-checkout": "*",
+        "magento/module-shipping": "*",
+        "magento/module-payment": "*"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {
+            "Acme\\QuickCheckout\\": ""
+        }
+    }
+}

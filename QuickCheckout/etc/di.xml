@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Checkout\Block\Checkout\LayoutProcessor">
+        <plugin name="acme_quickcheckout_layout_processor" type="Acme\QuickCheckout\Plugin\Checkout\LayoutProcessorPlugin"/>
+    </type>
+    <type name="Magento\Checkout\Model\ShippingInformationManagement">
+        <plugin name="acme_quickcheckout_shipping_information" type="Acme\QuickCheckout\Plugin\Checkout\ShippingInformationPlugin"/>
+    </type>
+    <preference for="Acme\QuickCheckout\Api\CheckoutConfigInterface" type="Acme\QuickCheckout\Model\CheckoutConfigProvider"/>
+    <type name="Magento\Checkout\Model\CompositeConfigProvider">
+        <arguments>
+            <argument name="configProviders" xsi:type="array">
+                <item name="acme_quickcheckout_config_provider" xsi:type="object">Acme\QuickCheckout\Model\CheckoutConfigProvider</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

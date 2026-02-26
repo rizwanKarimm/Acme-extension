@@ -1,0 +1,15 @@
+<div class="account-detection-popup" data-bind="visible: showLoginForm, fadeIn: showLoginForm">
+    <div class="popup-header">
+        <h3><span data-bind="text: $t('Existing Account Found')"></span></h3>
+        <button class="close" data-bind="click: function() { showLoginForm(false); }">×</button>
+    </div>
+    <div class="popup-content">
+        <p data-bind="text: $t('An account with this email already exists. Please log in to continue.')"></p>
+        <button class="action primary" data-bind="click: loginCustomer">
+            <span data-bind="text: $t('Log In')"></span>
+        </button>
+        <button class="action secondary" data-bind="click: function() { showLoginForm(false); }">
+            <span data-bind="text: $t('Continue as Guest')"></span>
+        </button>
+    </div>
+</div>

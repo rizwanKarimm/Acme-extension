@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Acme_Base::acme" title="Acme" module="Acme_Base" sortOrder="100" resource="Magento_Backend::system"/>
+        <add id="Acme_Base::configuration" title="Configuration" module="Acme_Base" sortOrder="10" parent="Acme_Base::acme" action="adminhtml/system_config/edit/section/acme_base" resource="Magento_Config::config"/>
+        <add id="Acme_Base::quickcheckout" title="Quick Checkout" module="Acme_Base" sortOrder="20" parent="Acme_Base::acme" action="adminhtml/system_config/edit/section/acme_quickcheckout" resource="Magento_Config::config"/>
+    </menu>
+</config>
